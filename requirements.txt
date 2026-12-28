@@ -23,5 +23,5 @@ Pillow>=13.0.0
 mutagen>=1.47.0
 
 # Testing
-pytest>=8.0.0
+pytest>=9.2.0
 pytest-mock>=3.14.0
